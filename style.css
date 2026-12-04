@@ -1,0 +1,569 @@
+body {
+    background: #080812;
+}
+.navber {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: sans-serif;
+    background: #0c0c1a;
+    border-bottom: 0px solid rgb(255, 225, 225);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+nav>a {
+    color: white;
+    font-family: sans-serif;
+    text-decoration: none;
+    margin-right: 12px;
+}
+.hire-btn {
+    background: transparent;
+    color: white;
+    border: 2px solid #a020f0;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hire-btn:hover {
+    background: #8b20ff;
+    box-shadow: 0 0 15px #8b20ff;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+}
+
+
+
+/* Click hone par gradient */
+nav a:focus {
+    background: linear-gradient(90deg, #a020f0, #6200ff);
+    color: white;
+}
+
+/* Mouse se doosre link par click karne par */
+nav a:focus:not(:focus-visible) {
+    background: linear-gradient(90deg, #a020f0, #6200ff);
+}
+
+section {
+    font-family: sans-serif;
+     margin-left: 60px;
+}
+.head1{
+    color: white;
+    font-weight: bold;
+}
+.head01{
+    color: white;
+    font-size: 68px;
+    font-weight: bold;
+    margin-top: -27px;
+}
+#home {
+    margin-top: 80px;
+}
+.span1 {
+    color: #a020f0;
+}
+h2 {
+    color: white;
+}
+.fa-code {
+    color: #a020f0;
+    font-size: 25px;
+    text-shadow: 0 0 10px #a020f0;
+}
+.head22 {
+    font-weight: 400;
+    margin-top: -45px;
+}
+.section1 {
+    margin-left: 60px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #0e0e1f;
+}
+.para1 {
+    color: white;
+    font-weight: 400;
+    margin-top: -9px;
+}
+.logo2 {
+    width: 500px;
+    margin-right: 105px;
+}
+.content {
+    margin-top: 25x;
+}
+.line {
+    color: #a855f7;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0 12px;
+}
+.head3 {
+    color: white;
+}
+.section2 {
+    display: flex;
+}
+.content2 {
+    margin-top: 25px;
+    margin-left: 100px;
+}
+.para2 {
+    color: white;
+    font-size: 15px;
+}
+.card {
+    display: inline-block;
+    margin-right: 29px;
+    width: 85px;
+    height: 90px;
+    background: #161616;
+    border-radius: 10px;
+    padding: 8px;
+}
+.card:hover {
+    box-shadow: 0 0 15px #8b20ff;
+    width: 86px;
+    height: 91px;
+}
+nav a:hover {
+    background: linear-gradient(90deg, #a020f0, #6200ff);
+    color: white;
+}
+nav a:active {
+    background: linear-gradient(90deg, #a020f0, #6200ff);
+    color: white;
+}
+.card1 {
+    display: inline-block;
+    margin-right: 29px;
+    width: 240px;
+    height: 120px;
+    background: #161616;
+    border-radius: 10px;
+    padding: 8px;
+    margin-top: 20px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+}
+.card1:hover {
+    box-shadow: 0 0 15px #8b20ff;
+    width: 241px;
+    height: 121px;
+}
+.head30 {
+    color: white;
+}
+
+
+
+.contact {
+    background: #080812;
+    color: white;
+    padding: 50px 7%;
+    margin-left: -40px;
+}
+
+.contact h1 {
+    font-size: 35px;
+}
+
+.contact h1 span {
+    color: #a020f0;
+}
+
+.contact > p {
+    color: #ccc;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    background: #11111d;
+    border: 1px solid #302044;
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    min-width: 260px;
+    /* text-align: left; */
+}
+
+.contact-info h2 {
+    color: #b45cff;
+}
+
+.contact-info p {
+    margin: 25px 0;
+}
+
+.contact-info i {
+    color: #a020f0;
+    margin-right: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background: #080812;
+    border: 1px solid #49305f;
+    border-radius: 8px;
+    padding: 13px;
+    margin-bottom: 15px;
+    color: white;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #a020f0;
+}
+
+.contact-form button {
+    background: linear-gradient(90deg, #7900ff, #b000ff);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+
+
+
+
+/* ============================= */
+/* MOBILE RESPONSIVE CSS */
+/* ============================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navber {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    .logo1 {
+        width: 55px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 9px 8px;
+        margin: 0;
+    }
+
+    .hire-btn {
+        padding: 9px 20px;
+        font-size: 13px;
+    }
+
+    /* Home Section */
+    #home {
+        margin-top: 30px;
+    }
+
+    .section1 {
+        margin: 0;
+        padding: 30px 20px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .content {
+        margin-top: 10px;
+    }
+
+    .head1 {
+        font-size: 23px;
+    }
+
+    .head01 {
+        font-size: 42px;
+        margin-top: -10px;
+    }
+
+    .head22 {
+        font-size: 19px;
+        margin-top: -15px;
+    }
+
+    .para1 {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .logo2 {
+        width: 100%;
+        max-width: 350px;
+        margin: 20px 0 0;
+    }
+
+    /* About Section */
+    .section2 {
+        margin: 0;
+        padding: 30px 20px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .img3 img {
+        width: 200px;
+        height: auto;
+    }
+
+    .content2 {
+        margin: 20px 0;
+        width: 100%;
+    }
+
+    .head3 {
+        font-size: 23px;
+    }
+
+    .para2 {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Skills Section */
+    #skills {
+        margin: 0;
+        width: 100%;
+    }
+
+    #skills .content2 {
+        margin: 20px 0;
+    }
+
+    .card {
+        width: 75px;
+        height: 80px;
+        margin: 8px 5px;
+        padding: 5px;
+    }
+
+    .card img {
+        width: 70px;
+        max-width: 100%;
+    }
+
+    .card:hover {
+        width: 75px;
+        height: 80px;
+    }
+
+    /* Projects Section */
+    .section3 {
+        margin: 0;
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .card1 {
+        display: block;
+        width: 85%;
+        max-width: 300px;
+        height: auto;
+        min-height: 110px;
+        margin: 15px auto;
+        box-sizing: border-box;
+    }
+
+    .card1:hover {
+        width: 85%;
+        height: auto;
+    }
+
+    .head30 {
+        font-size: 19px;
+    }
+
+    /* Contact Section */
+    .contact {
+        margin: 0;
+        padding: 35px 20px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .contact-info p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
+
+
+/* Small Mobile Screens */
+@media screen and (max-width: 400px) {
+
+    .head01 {
+        font-size: 34px;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 8px 6px;
+    }
+
+    .card {
+        width: 65px;
+        height: 70px;
+        margin: 6px 3px;
+    }
+
+    .card img {
+        width: 60px;
+    }
+
+    .para2 {
+        font-size: 13px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
