@@ -9,13 +9,13 @@
 
 <br/><br/>
 
-<a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
-  <img src="[https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20DEMO-View%20Portfolio-7C3AED?style=for-the-badge&labelColor=1e1b4b](https://unarkhattab456.github.io/My-Portfolio/)" alt="Live Demo" />
+<a href="(https://unarkhattab456.github.io/My-Portfolio/)">
+  <img src="[https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20DEMO-View%20Portfolio-7C3AED?style=for-the-badge&labelColor=1e1b4b]" alt="Live Demo" />
 </a>
-<a href="https://github.com/YOUR-USERNAME">
+<a href="https://github.com/unarkhattab456">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="mailto:your-email@example.com">
+<a href="unarkhattab456@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
@@ -31,7 +31,7 @@
 
 <div align="center">
 
-### 🌐 [**https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+### 🌐 [**https://unarkhattab456.github.io/My-Portfolio/)
 
 <!-- Apna screenshot yahan lagayen: -->
 <!-- <img src="images/preview.png" width="90%" alt="Portfolio Preview" /> -->
