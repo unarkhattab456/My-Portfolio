@@ -10,7 +10,7 @@
 <br/><br/>
 
 <a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
-  <img src="https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20DEMO-View%20Portfolio-7C3AED?style=for-the-badge&labelColor=1e1b4b" alt="Live Demo" />
+  <img src="[https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20DEMO-View%20Portfolio-7C3AED?style=for-the-badge&labelColor=1e1b4b](https://unarkhattab456.github.io/My-Portfolio/)" alt="Live Demo" />
 </a>
 <a href="https://github.com/YOUR-USERNAME">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
